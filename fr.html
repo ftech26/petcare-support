@@ -44,16 +44,18 @@ footer a { color: #0a7ea4; }
 <h3>Comment commencer ?</h3>
 <p>Depuis l&#x27;accueil, touchez « Ajouter un animal » (ou ouvrez l&#x27;onglet Animaux) : nom, espèce et poids suffisent, le reste est facultatif. Ajoutez ensuite un traitement depuis Traitements et, si vous voulez, importez un bilan depuis Documents.</p>
 <h3>Faut-il un compte ?</h3>
-<p>Non. Aucun compte, aucun abonnement obligatoire, aucun serveur : l&#x27;app fonctionne hors ligne et vos données restent sur votre appareil.</p>
+<p>Non. Il n&#x27;y a ni compte PetCare AI ni serveur de notre part : l&#x27;app fonctionne aussi hors ligne. Pour synchroniser vos données entre vos appareils, il suffit d&#x27;être connecté à iCloud avec le même identifiant Apple.</p>
 </section>
 <section>
 <h2>Données et sauvegardes</h2>
 <h3>Où sont mes données ?</h3>
-<p>Dans le dossier privé de l&#x27;app, sur votre appareil. Photos et documents sont protégés par le système et, si vous activez le verrouillage, par Face ID.</p>
+<p>Sur votre appareil, dans le dossier privé de l&#x27;app et, si iCloud est disponible, dans votre espace iCloud privé, auquel le développeur n&#x27;a pas accès. Photos et documents sont protégés par le système et, si vous activez le verrouillage, par Face ID.</p>
+<h3>Comment fonctionne la synchronisation iCloud ?</h3>
+<p>PetCare AI synchronise vos données entre les iPhone et iPad connectés au même identifiant Apple, via la base de données iCloud privée d&#x27;Apple (CloudKit) : le développeur ne peut pas la lire. L&#x27;état s&#x27;affiche dans Réglages → iCloud de l&#x27;app. Si iCloud n&#x27;est pas disponible, l&#x27;app reste utilisable en local : vos données restent sur l&#x27;appareil et la synchronisation reprend ensuite.</p>
 <h3>Comment sauvegarder ou changer de téléphone ?</h3>
 <p>Réglages → Données → « Exporter les données » crée un fichier JSON à enregistrer dans Fichiers ou iCloud Drive. Utilisez « Exporter une sauvegarde chiffrée » pour le protéger par mot de passe. Sur le nouvel appareil : Réglages → « Restaurer une sauvegarde ». La sauvegarde automatique hebdomadaire reste sur l&#x27;appareil et se gère dans « Sauvegarde automatique ».</p>
 <h3>Comment tout supprimer ?</h3>
-<p>Réglages → « Effacer toutes les données » (dernière entrée) : cela supprime animaux, traitements, documents et fichiers. Action irréversible : faites une sauvegarde avant. Supprimer l&#x27;app efface aussi les données locales.</p>
+<p>Réglages → « Effacer toutes les données » (dernière entrée) : cela supprime animaux, traitements, documents et fichiers et, si la synchronisation iCloud est active, demande aussi la suppression de la copie iCloud. Action irréversible : faites une sauvegarde avant. Si vous supprimez seulement l&#x27;app, la copie iCloud reste : vous pouvez l&#x27;effacer dans Réglages iOS → [votre nom] → iCloud → Gérer le stockage.</p>
 </section>
 <section>
 <h2>Abonnement Premium</h2>
@@ -79,7 +81,7 @@ footer a { color: #0a7ea4; }
 <p class="requirements">Configuration requise : iPhone ou iPad avec iOS 18 ou version ultérieure.</p>
 <footer>
 <a href="https://ftech26.github.io/petcare-privacy/">Politique de confidentialité</a>
- · 06/12/2026
+ · 14/12/2026
 </footer>
 </main>
 </body>
