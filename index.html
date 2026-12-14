@@ -44,16 +44,18 @@ footer a { color: #0a7ea4; }
 <h3>How do I start?</h3>
 <p>From Home tap “Add pet” (or open the Pets tab): name, species and weight are enough, everything else is optional. Then add a therapy from Therapies and, if you want, import a report from Documents.</p>
 <h3>Do I need an account?</h3>
-<p>No. There are no accounts, no mandatory subscriptions and no servers: the app works offline and your data stays on your device.</p>
+<p>No. There is no PetCare AI account and no server of ours: the app also works offline. To sync your data between your own devices you just need to be signed in to iCloud with the same Apple ID.</p>
 </section>
 <section>
 <h2>Data and backups</h2>
 <h3>Where is my data stored?</h3>
-<p>In the app&#x27;s private folder on your device. Photos and documents are protected by the system and, if you enable the lock, by Face ID.</p>
+<p>On your device, in the app&#x27;s private folder and, when iCloud is available, in your private iCloud space, which the developer cannot access. Photos and documents are protected by the system and, if you enable the lock, by Face ID.</p>
+<h3>How does iCloud sync work?</h3>
+<p>PetCare AI syncs your data between iPhones and iPads signed in with the same Apple ID, using Apple&#x27;s private iCloud database (CloudKit); the developer cannot read it. You can see the status under Settings → iCloud in the app. If iCloud is unavailable the app stays local-first: your data stays on the device and syncing resumes later.</p>
 <h3>How do I back up or move to a new phone?</h3>
 <p>Settings → Data → “Export data” creates a JSON file you can save to Files or iCloud Drive. Use “Export encrypted backup” to protect it with a password. On the new device open Settings → “Restore backup”. The weekly automatic backup stays on device and is managed under “Automatic backup”.</p>
 <h3>How do I delete all data?</h3>
-<p>Settings → “Erase all data” (last item): it removes pets, therapies, documents and files. It cannot be undone, so make a backup first. Deleting the app also removes local data.</p>
+<p>Settings → “Erase all data” (last item): it removes pets, therapies, documents and files and, when iCloud sync is on, also asks iCloud to delete the synced copy. It cannot be undone, so make a backup first. If you only delete the app, the iCloud copy stays: you can remove it from iOS Settings → [your name] → iCloud → Manage storage.</p>
 </section>
 <section>
 <h2>Premium subscription</h2>
@@ -79,7 +81,7 @@ footer a { color: #0a7ea4; }
 <p class="requirements">Requirements: iPhone or iPad with iOS 18 or later.</p>
 <footer>
 <a href="https://ftech26.github.io/petcare-privacy/">Privacy policy</a>
- · 06/12/2026
+ · 14/12/2026
 </footer>
 </main>
 </body>
