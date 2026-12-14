@@ -44,16 +44,18 @@ footer a { color: #0a7ea4; }
 <h3>Come inizio?</h3>
 <p>Dalla schermata Home tocca “Aggiungi animale” (o apri la tab Animali): servono nome, specie e peso, il resto è facoltativo. Poi aggiungi una terapia da Terapie e, se vuoi, importa un referto da Documenti.</p>
 <h3>Serve un account?</h3>
-<p>No. Non ci sono account, abbonamenti obbligatori né server: l&#x27;app funziona offline e i dati restano sul tuo dispositivo.</p>
+<p>No. Non c&#x27;è un account PetCare AI né un server nostro: l&#x27;app funziona anche offline. Per sincronizzare i dati tra i tuoi dispositivi basta essere collegati a iCloud con lo stesso Apple ID.</p>
 </section>
 <section>
 <h2>Dati e backup</h2>
 <h3>Dove sono salvati i miei dati?</h3>
-<p>In una cartella privata dell&#x27;app sul dispositivo. Le foto e i documenti sono protetti dal sistema e, se attivi il blocco, da Face ID.</p>
+<p>Sul tuo dispositivo, in una cartella privata dell&#x27;app e, se iCloud è disponibile, nel tuo spazio iCloud privato, a cui lo sviluppatore non ha accesso. Le foto e i documenti sono protetti dal sistema e, se attivi il blocco, da Face ID.</p>
+<h3>Come funziona la sincronizzazione con iCloud?</h3>
+<p>PetCare AI sincronizza i dati tra gli iPhone e gli iPad con lo stesso Apple ID usando il database privato iCloud di Apple (CloudKit): lo sviluppatore non può leggerli. Lo stato si vede in Impostazioni → iCloud dentro l&#x27;app. Se iCloud non è disponibile l&#x27;app resta local-first: i dati restano sul dispositivo e la sincronizzazione riprende dopo.</p>
 <h3>Come faccio un backup o cambio telefono?</h3>
 <p>Impostazioni → Dati → “Esporta dati” crea un file JSON che puoi salvare su File o iCloud Drive. Se vuoi proteggerlo con una password usa “Esporta backup cifrato”. Sul nuovo dispositivo apri Impostazioni → “Ripristina backup”. Il backup automatico settimanale resta sul dispositivo e si gestisce da “Backup automatico”.</p>
 <h3>Come cancello tutti i dati?</h3>
-<p>Impostazioni → “Azzera archivio” (ultima voce): elimina animali, terapie, documenti e file. È irreversibile: fai prima un backup. In alternativa, eliminando l&#x27;app si cancellano i dati locali.</p>
+<p>Impostazioni → “Azzera archivio” (ultima voce): elimina animali, terapie, documenti e file e, con la sincronizzazione iCloud attiva, chiede di eliminare anche la copia in iCloud. È irreversibile: fai prima un backup. Se elimini solo l&#x27;app, la copia in iCloud resta: puoi rimuoverla da Impostazioni iOS → [il tuo nome] → iCloud → Gestione spazio.</p>
 </section>
 <section>
 <h2>Abbonamento Premium</h2>
@@ -79,7 +81,7 @@ footer a { color: #0a7ea4; }
 <p class="requirements">Requisiti: iPhone o iPad con iOS 18 o successivo.</p>
 <footer>
 <a href="https://ftech26.github.io/petcare-privacy/">Informativa sulla privacy</a>
- · 06/12/2026
+ · 14/12/2026
 </footer>
 </main>
 </body>
